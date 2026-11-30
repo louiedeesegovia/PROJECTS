@@ -1,0 +1,93 @@
+[
+  {
+    "image": "12.jpg",
+    "category": "human",
+    "ratings": [
+      3.0,
+      4.0,
+      3.0,
+      3.0,
+      3.0
+    ],
+    "mean_score": 3.2,
+    "raw_entry": null
+  },
+  {
+    "image": "5511.jpg",
+    "category": "plant",
+    "ratings": [
+      4.0,
+      3.0,
+      2.0,
+      4.0,
+      4.0
+    ],
+    "mean_score": 3.4,
+    "raw_entry": null
+  },
+  {
+    "image": "5624.jpg",
+    "category": "architecture",
+    "ratings": [
+      3.0,
+      3.0,
+      3.0,
+      3.0,
+      3.0
+    ],
+    "mean_score": 3.0,
+    "raw_entry": null
+  },
+  {
+    "image": "6421.jpg",
+    "category": "static",
+    "ratings": [
+      2.0,
+      2.0,
+      2.0,
+      2.0,
+      2.0
+    ],
+    "mean_score": 2.0,
+    "raw_entry": null
+  },
+  {
+    "image": "6341.jpg",
+    "category": "cityscape",
+    "ratings": [
+      3.0,
+      3.0,
+      4.0,
+      3.0,
+      3.0
+    ],
+    "mean_score": 3.2,
+    "raw_entry": null
+  },
+  {
+    "image": "8768.jpg",
+    "category": "landscape",
+    "ratings": [
+      3.0,
+      4.0,
+      4.0,
+      3.0,
+      3.0
+    ],
+    "mean_score": 3.4,
+    "raw_entry": null
+  },
+  {
+    "image": "8824.jpg",
+    "category": "animal",
+    "ratings": [
+      3.0,
+      2.0,
+      4.0,
+      3.0,
+      3.0
+    ],
+    "mean_score": 3.0,
+    "raw_entry": null
+  }
+]
