@@ -1,0 +1,30 @@
+{
+  "args": {
+    "backbone": "resnet18",
+    "proj": 512,
+    "mode": "final",
+    "seed": 1,
+    "epochs": 50,
+    "patience": 10,
+    "bs": 16,
+    "lr": 0.0001,
+    "bb_lr_mult": 0.01,
+    "workers": 2,
+    "weighted": 1,
+    "out": "runs_sched",
+    "max_train": 0,
+    "lr_milestones": "30,40"
+  },
+  "params_total": 46095424,
+  "params_backbone": 11176512,
+  "peak_mem_mb": 1202.2841796875,
+  "median_train_sec": 87.43166077136993,
+  "epochs_run": 50,
+  "test": {
+    "mse": 0.4278041422367096,
+    "emd1": 0.1117143998647991,
+    "emd2": 0.18881167236127352,
+    "srcc": 0.6188227558518582,
+    "lcc": 0.6288182696743077
+  }
+}
